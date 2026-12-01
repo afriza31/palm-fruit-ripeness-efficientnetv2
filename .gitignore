@@ -1,0 +1,5 @@
+palm-fruit.folder/
+palm-fruit-fixed/
+*.pth
+.ipynb_checkpoints/
+__pycache__/
